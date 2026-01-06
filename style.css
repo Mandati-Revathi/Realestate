@@ -1,0 +1,26 @@
+body{
+    background-image:url("https://static.vecteezy.com/system/resources/previews/036/725/233/non_2x/ai-generated-real-estate-advertisment-background-with-copy-space-free-photo.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+   
+}
+.section{
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-top: 200px;
+}
+#email{
+    background-color:cornsilk;
+}
+#password{
+    background-color:cornsilk;
+}
+
+#id{
+    background-color:cornsilk;
+}
+h1{
+    color: darkseagreen;
+
+}
